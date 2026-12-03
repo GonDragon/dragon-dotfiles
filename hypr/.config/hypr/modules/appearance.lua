@@ -221,3 +221,22 @@ hl.window_rule({
     move  = "20 monitor_h-120",
     float = true,
 })
+
+-- Custom windowrules
+hl.window_rule({
+    name  = "Floating notes",
+    match = { class = "kitty-notes" },
+
+    --workspace = "f[1]",
+    float     = true,
+    size      = {800, 600},
+})
+
+hl.window_rule({
+    name  = "Floating btop",
+    match = { class = "kitty-btop" },
+
+    --workspace = "f[1]",
+    float     = true,
+    size      = {800, 600},
+})

@@ -8,6 +8,7 @@ local fileManager = "thunar"
 local launcher    = "rofi -show drun"
 local browser     = "firefox"
 local taskmanager = "kitty -o confirm_os_window_close=0 --class kitty-btop -- btop -f gondragon"
+local notes       = "kitty -o confirm_os_window_close=0 --class kitty-notes -- tjournal && exit"
 
 ---------------------
 ---- KEYBINDINGS ----
@@ -21,10 +22,11 @@ hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(launcher))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
+hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(notes))
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd(taskmanager))
 
 -- Control de ventana
-hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
+--hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
