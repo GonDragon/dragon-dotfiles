@@ -35,13 +35,13 @@ hl.env("HYPRCURSOR_SIZE", "24")
 -- Refer to https://wiki.hypr.land/configuring/core/config-options/
 hl.config({
     general = {
-        gaps_in  = 3,
+        gaps_in  = 4,
         gaps_out = 15,
 
         border_size = 2,
 
         col = {
-            active_border   = { colors = {"rgba(6666ffaa)", "rgba(aa00aaaa)"}, angle = 90 },
+            active_border   = { colors = {"rgba(4444aaff)", "rgba(4444aa33)"}, angle = 90 },
             inactive_border = "rgba(59595988)",
         },
 
@@ -55,7 +55,7 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 15,
+        rounding       = 30,
         rounding_power = 1,
 
         -- Change transparency of focused and unfocused windows
@@ -64,14 +64,14 @@ hl.config({
 
         shadow = {
             enabled      = true,
-            range        = 6,
+            range        = 1,
             render_power = 3,
             color        = 0xee1a1a3a,
         },
 
         blur = {
             enabled   = true,
-            size      = 6,
+            size      = 1,
             passes    = 3,
             vibrancy  = 0.1696,
         },

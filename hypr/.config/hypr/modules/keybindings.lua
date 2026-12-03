@@ -7,7 +7,7 @@ local terminal    = "kitty"
 local fileManager = "thunar"
 local launcher    = "rofi -show drun"
 local browser     = "firefox"
-local taskmanager = "kitty -o confirm_os_window_close=0 -- btop -f gondragon"
+local taskmanager = "kitty -o confirm_os_window_close=0 --class kitty-btop -- btop -f gondragon"
 
 ---------------------
 ---- KEYBINDINGS ----
