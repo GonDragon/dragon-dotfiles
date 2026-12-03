@@ -15,6 +15,7 @@ hl.on("hyprland.start", function ()
   hl.exec_cmd("wl-paste --type text --watch cliphist store")
   hl.exec_cmd("wl-paste --type image --watch cliphist store")
   hl.exec_cmd("hypridle")
+  hl.exec_cmd("awww-daemon && awww img /home/gondragon/Imágenes/Wallpapers/wallhaven-5y5jp1-retocada.png")
 end)
 
 hl.config({ misc = { allow_session_lock_restore = true } })
