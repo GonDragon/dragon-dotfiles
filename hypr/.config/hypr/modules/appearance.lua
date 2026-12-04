@@ -240,3 +240,12 @@ hl.window_rule({
     float     = true,
     size      = {800, 600},
 })
+
+hl.window_rule({
+    name  = "Floating claude",
+    match = { class = "kitty-claude" },
+
+    --workspace = "f[1]",
+    float     = true,
+    size      = {800, 600},
+})
