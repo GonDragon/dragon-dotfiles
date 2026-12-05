@@ -6,7 +6,7 @@
 
 set -e
 
-PACKAGES="fastfetch hypr kitty rofi zsh quickshell"
+PACKAGES="fastfetch hypr kitty rofi zsh quickshell mako"
 
 command -v stow >/dev/null 2>&1 || { echo "stow no está instalado" >&2; exit 1; }
 
