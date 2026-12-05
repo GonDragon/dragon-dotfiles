@@ -249,3 +249,12 @@ hl.window_rule({
     float     = true,
     size      = {800, 600},
 })
+
+hl.window_rule({
+    name  = "Floating update",
+    match = { class = "kitty-update" },
+
+    --workspace = "f[1]",
+    float     = true,
+    size      = {1000, 800},
+})

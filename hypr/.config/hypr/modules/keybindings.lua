@@ -6,10 +6,11 @@
 local terminal    = "kitty"
 local fileManager = "thunar"
 local launcher    = "rofi -show drun"
-local browser     = "firefox"
+local browser     = "zen-browser"
 local taskmanager = "kitty -o confirm_os_window_close=0 --class kitty-btop -- btop -f gondragon"
 local notes       = "kitty -o confirm_os_window_close=0 --class kitty-notes -- tjournal && exit"
 local claude      = "kitty -o confirm_os_window_close=0 --class kitty-claude -- claude && exit"
+local update      = "kitty -o confirm_os_window_close=0 --class kitty-update -- arch-update && exit"
 
 ---------------------
 ---- KEYBINDINGS ----
@@ -26,6 +27,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(notes))
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd(taskmanager))
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd(claude))
+hl.bind(mainMod .. " + U", hl.dsp.exec_cmd(update))
 
 -- Control de ventana
 --hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
