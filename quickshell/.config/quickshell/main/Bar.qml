@@ -13,8 +13,29 @@ Scope {
       implicitWidth: Theme.barSize
       color: Theme.backgroundColor
 
-      ClockWidget {
-        anchors.centerIn: parent
+      Column {
+        anchors { top: parent.top; left: parent.left; right: parent.right }
+
+        PowerWidget {}
+        WorkspacesWidget {}
+      }
+
+      Column {
+        anchors { verticalCenter: parent.verticalCenter; left: parent.left; right: parent.right }
+
+        TrayWidget {}
+      }
+
+      Column {
+        anchors { bottom: parent.bottom; left: parent.left; right: parent.right }
+
+        NetworkWidget {}
+        VolumeWidget {}
+        ClockWidget {
+          anchors.horizontalCenter: parent.horizontalCenter
+        }
+        WeatherWidget {}
+        BatteryWidget {}
       }
     }
   }
