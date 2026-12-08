@@ -1,5 +1,5 @@
 import QtQuick
 
-Text {
+CyberText {
   text: Time.time
 }

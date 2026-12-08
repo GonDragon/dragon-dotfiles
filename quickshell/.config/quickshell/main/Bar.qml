@@ -11,6 +11,7 @@ Scope {
 
       anchors { top: true; left: true; right: true }
       implicitHeight: 30
+      color: Theme.backgroundColor
 
       ClockWidget {
         anchors.centerIn: parent
