@@ -1,4 +1,5 @@
 import QtQuick
+import qs.Theme
 
 Rectangle {
   implicitWidth: Theme.barSize

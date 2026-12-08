@@ -1,5 +1,14 @@
 import Quickshell
 import QtQuick
+import qs.Theme
+import qs.Sidebar.Widgets.Power
+import qs.Sidebar.Widgets.Workspaces
+import qs.Sidebar.Widgets.Tray
+import qs.Sidebar.Widgets.Network
+import qs.Sidebar.Widgets.Volume
+import qs.Sidebar.Widgets.Clock
+import qs.Sidebar.Widgets.Weather
+import qs.Sidebar.Widgets.Battery
 
 Scope {
   Variants {
@@ -16,26 +25,26 @@ Scope {
       Column {
         anchors { top: parent.top; left: parent.left; right: parent.right }
 
-        PowerWidget {}
-        WorkspacesWidget {}
+        Power {}
+        Workspaces {}
       }
 
       Column {
         anchors { verticalCenter: parent.verticalCenter; left: parent.left; right: parent.right }
 
-        TrayWidget {}
+        Tray {}
       }
 
       Column {
         anchors { bottom: parent.bottom; left: parent.left; right: parent.right }
 
-        NetworkWidget {}
-        VolumeWidget {}
-        ClockWidget {
+        Network {}
+        Volume {}
+        Clock {
           anchors.horizontalCenter: parent.horizontalCenter
         }
-        WeatherWidget {}
-        BatteryWidget {}
+        Weather {}
+        Battery {}
       }
     }
   }

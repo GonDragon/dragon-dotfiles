@@ -1,5 +1,6 @@
 import Quickshell.Hyprland
 import QtQuick
+import qs.Theme
 
 Item {
   implicitWidth: Theme.barSize
