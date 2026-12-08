@@ -1,5 +1,5 @@
 import QtQuick
 
 CyberText {
-  text: Time.time
+  text: Time.timeVertical
 }

@@ -9,8 +9,8 @@ Scope {
       required property var modelData
       screen: modelData
 
-      anchors { top: true; left: true; right: true }
-      implicitHeight: 30
+      anchors { top: true; bottom: true; left: true }
+      implicitWidth: Theme.barSize
       color: Theme.backgroundColor
 
       ClockWidget {
