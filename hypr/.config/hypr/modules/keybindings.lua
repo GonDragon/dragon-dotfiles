@@ -4,7 +4,7 @@
 
 -- Set programs that you use
 local terminal    = "kitty"
-local fileManager = "thunar"
+local fileManager = "kitty -o confirm_os_window_close=0 --class kitty-fm -- yazi && exit"
 local launcher    = "rofi -show drun"
 local browser     = "zen-browser"
 local taskmanager = "kitty -o confirm_os_window_close=0 --class kitty-btop -- btop -f gondragon"
