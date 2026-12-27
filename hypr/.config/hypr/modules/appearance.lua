@@ -265,3 +265,10 @@ hl.window_rule({
     float     = true,
     size      = {1000, 800},
 })
+
+hl.window_rule({
+    name = "Transparent code-oss",
+    match = { class = "code-oss" },
+
+    opacity = "0.85 0.80",
+})
