@@ -8,7 +8,7 @@ local fileManager = "kitty -o confirm_os_window_close=0 --class kitty-fm -- yazi
 local launcher    = "rofi -show drun"
 local browser     = "zen-browser"
 local taskmanager = "kitty -o confirm_os_window_close=0 --class kitty-btop -- btop -f gondragon"
-local notes       = "kitty -o confirm_os_window_close=0 --class kitty-notes -- tjournal && exit"
+local notes       = "kitty -o confirm_os_window_close=0 --class kitty-notes -- clin"
 local claude      = "kitty -o confirm_os_window_close=0 --class kitty-claude -- claude && exit"
 local update      = "kitty -o confirm_os_window_close=0 --class kitty-update -- arch-update && exit"
 
